@@ -1,3 +1,0 @@
-Home
-Install
-Install: hola
