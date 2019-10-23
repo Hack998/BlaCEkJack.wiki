@@ -15,4 +15,3 @@
 * El botón de "Ok", revisara que los nombres de usuarios cumplan lo estipulado anteriormente, en el caso que lo cumplan iniciara el juego; en caso contrario regresa todos los valores a los de inicio.
 
 ### EN LA PANTALLA DE JUEGO
-![Image](file:////home/samuel/Descargas/Pantalladejuego.png)
