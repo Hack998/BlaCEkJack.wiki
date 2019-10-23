@@ -27,8 +27,8 @@
 * Cuando todos los jugadores se hayan "plantado" y el Crupier se haya plantado, se ira a la pantalla de puntuaciones.
 
 ### EN LA PANTALLA DE PUNTUACIONES
-* Se puede ver los jugadores ordenados según el puntare.
+* Se puede ver los jugadores ordenados según el puntaje.
 * El jugador que gana es el mas cercano a 21, pero si se paso de este valor no puede ganar.
-* Se ver la cantidad de victorias que tienen los jugadores.
+* Se puede ver la cantidad de victorias que tienen los jugadores.
 * El botón de "Play Again", permite jugar otra vez manteniendo los jugadores y sus rachas.
 * El botón de "Finish", termina el programa.
